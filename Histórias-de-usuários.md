@@ -1,5 +1,4 @@
 # Histórias de usuários
-
 ## USUA.1 (Loguin no sistema)
 - Dado que o usuário esteje na tela de login quando ele informar email informar email institucional e senha válidos. Então, o  sistema deve permitir o acesso.
 
@@ -14,3 +13,6 @@
 
 ## USUA.5 (Compromisso)
 - Dado que o usuário esteja logado quando ele editar um compromisso criado por ele. Então, o sistema deve atualizar as informações corretamente.
+
+## USUA.6 
+- Dado que o usuário esteja ligado quando ele excluir um compromisso criado por ele. Então, o sistema deve remover o compromisso do calendário
