@@ -1,9 +1,9 @@
-# Histórias de usuários
-## USUA.1 (Loguin no sistema)
-- Dado que o usuário esteje na tela de login quando ele informar email informar email institucional e senha válidos. Então, o  sistema deve permitir o acesso.
+
+## USUA.1 (Login no sistema)
+- Dado que o usuário esteja na tela de login quando ele informar e-mail informar e-mail institucional e senha válidos. Então, o  sistema deve permitir o acesso.
 
 ## USUA.2 (Cadastro)
-- Dado que o usuário esteja logado quando ele preencher título, data e horário e clicar em salvar. Então, o sistema deve cadastar o compromisso com sucesso
+- Dado que o usuário esteja logado quando ele preencher título, data e horário e clicar em salvar. Então, o sistema deve cadastrar o compromisso com sucesso
 
 ## USUA.3 (Calendário)
 - Dado que existam compromissos cadastrados quando o usuário acessar o calendário. Então, o sistema deve exibir os compromissos organizados por data
