@@ -1,6 +1,6 @@
 
 ## USUA.1 (Login no sistema)
-- Dado que o usuário esteja na tela de login quando ele informar e-mail informar e-mail institucional e senha válidos. Então, o  sistema deve permitir o acesso.
+- Dado que o usuário esteja na tela de login quando ele informar e-mail informar e senha válidos. Então, o  sistema deve permitir o acesso.
 
 ## USUA.2 (Cadastro)
 - Dado que o usuário esteja logado quando ele preencher título, data e horário e clicar em salvar. Então, o sistema deve cadastrar o compromisso com sucesso
