@@ -1,0 +1,1 @@
+Índice pretendido para atributos de qualidade
