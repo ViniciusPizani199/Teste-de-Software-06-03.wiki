@@ -1,8 +1,8 @@
 A matriz de rastreabilidade deve:
 
-Ter uma linha para cada teste
-Ter uma coluna para cada requisito (R#x) e modo de falha (F#x)
-Indicar, em cada célula, o estado do teste em relação ao requisito ou modo de falha
+    Ter uma linha para cada teste
+    Ter uma coluna para cada requisito (R#x) e modo de falha (F#x)
+    Indicar, em cada célula, o estado do teste em relação ao requisito ou modo de falha
 
 Os testes representados na matriz devem incluir:
 
