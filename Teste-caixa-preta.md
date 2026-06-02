@@ -1,0 +1,1 @@
+esta pagina vai ficar as aplicações da caixa preta: Partição de equivalência, Análise de valor de borda, Tabela de decisão 
