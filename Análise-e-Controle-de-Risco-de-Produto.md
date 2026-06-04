@@ -13,3 +13,27 @@ Login e acesso ao sistema | Redirecionamento incorreto após seleção do perfil
 </div></div><!--EndFragment-->
 </body>
 </html>
+<html><body>
+<!--StartFragment--><h1 data-section-id="zpwnao" data-start="1347" data-end="1360">Matriz FMEA</h1>
+<h3 data-section-id="bzzpoe" data-start="1362" data-end="1396">Matriz Severidade × Ocorrência</h3>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Severidade \ Ocorrência | Baixa (1-3) | Média (4-6) | Alta (7-10)
+-- | -- | -- | --
+Alta (7-10) |   | X |  
+Média (4-6) |   |   |  
+Baixa (1-3) |   |   |  
+
+</div></div>
+<h3 data-section-id="gc7bq3" data-start="1607" data-end="1624">Interpretação</h3>
+<p data-start="1626" data-end="1664">O modo de falha foi classificado como:</p>
+<ul data-start="1666" data-end="1712">
+<li data-section-id="1t3338p" data-start="1666" data-end="1688">
+Severidade: Alta (8)
+</li>
+<li data-section-id="l5gkf7" data-start="1689" data-end="1712">
+Ocorrência: Média (4)
+</li>
+</ul>
+<p data-start="1714" data-end="1831">Portanto, o risco encontra-se na região de <strong data-start="1757" data-end="1777">prioridade média</strong>, devendo ser tratado antes da implantação do sistema.</p><!--EndFragment-->
+</body>
+</html>
