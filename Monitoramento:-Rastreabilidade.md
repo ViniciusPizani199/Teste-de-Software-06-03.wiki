@@ -58,3 +58,24 @@ TF7 – Teste de Recuperação de Dados | - | - | - | - | - | - | - | - | - | - 
 </body></html><!--EndFragment-->
 </body>
 </html>
+<html><body>
+<!--StartFragment--><html><head></head><body>
+Símbolo | Significado
+
+-- | --
+
+P | Pendente
+
+C | Em construção
+
+I | Implementado
+
+A | Aprovado
+
+R | Reprovado
+
+_ | Não se aplica
+
+</body></html><!--EndFragment-->
+</body>
+</html>
