@@ -1,36 +1,60 @@
-A matriz de rastreabilidade deve:
+Requisitos
 
-    Ter uma linha para cada teste
-    Ter uma coluna para cada requisito (R#x) e modo de falha (F#x)
-    Indicar, em cada célula, o estado do teste em relação ao requisito ou modo de falha
+R1 – O usuário deve conseguir cadastrar um produto.
 
-Os testes representados na matriz devem incluir:
+R2 – O sistema deve permitir consultar produtos cadastrados.
 
-    Testes de aceite (relacionados aos requisitos)
-    Testes de controle de falha (relacionados aos modos de falha)
+R3 – O sistema deve permitir editar informações de um produto.
 
-O grupo deve atribuir índices únicos para:
+R4 – O sistema deve permitir excluir produtos.
 
-Cada teste de aceite (ex: T1, T2…)
-Cada teste de controle de falha (ex: TF1, TF2…)
-Cada requisito (R1, R2…)
-Cada modo de falha (F1, F2…)
+R5 – O sistema deve gerar relatório de análise de risco.
 
-Estados dos testes:
+Modos de Falha
 
-    P: Pendente
-    C: Em construção
-    I: Implementado
-    A: Aprovado
-    R: Reprovado
-    -: Não se aplica
+F1 – Falha ao salvar cadastro de produto.
 
-Exemplo:
+F2 – Dados incorretos exibidos na consulta.
 
-Teste | R1| R2| R3| F1| F2| F3
+F3 – Erro ao atualizar informações do produto.
 
-T1    | A | - | - | A | - | -
-T2    | - | C | - | - | C | -
-TF1   | - | - | - | P | - | P
-TF2   | - | - | - | - | - | R
+F4 – Exclusão indevida de produto.
 
+F5 – Relatório gerado com informações incompletas.
+
+F6 – Lentidão excessiva na geração do relatório.
+
+F7 – Perda de dados após falha do sistema.
+<html><body>
+<!--StartFragment--><html><head></head><body>
+Teste | R1 | R2 | R3 | R4 | R5 | F1 | F2 | F3 | F4 | F5 | F6 | F7
+
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+T1 – Cadastro de Produto | A | - | - | - | - | A | - | - | - | - | - | -
+
+T2 – Consulta de Produto | - | A | - | - | - | - | A | - | - | - | - | -
+
+T3 – Edição de Produto | - | - | A | - | - | - | - | A | - | - | - | -
+
+T4 – Exclusão de Produto | - | - | - | A | - | - | - | - | A | - | - | -
+
+T5 – Geração de Relatório | - | - | - | - | A | - | - | - | - | A | C | -
+
+TF1 – Teste de Falha no Cadastro | - | - | - | - | - | I | - | - | - | - | - | P
+
+TF2 – Teste de Consulta Inválida | - | - | - | - | - | - | I | - | - | - | - | -
+
+TF3 – Teste de Atualização Incorreta | - | - | - | - | - | - | - | I | - | - | - | -
+
+TF4 – Teste de Exclusão Indevida | - | - | - | - | - | - | - | - | R | - | - | -
+
+TF5 – Teste de Relatório Incompleto | - | - | - | - | - | - | - | - | - | C | - | -
+
+TF6 – Teste de Desempenho do Relatório | - | - | - | - | - | - | - | - | - | - | P | -
+
+TF7 – Teste de Recuperação de Dados | - | - | - | - | - | - | - | - | - | - | - | C
+
+</body></html><!--EndFragment-->
+</body>
+</html>
