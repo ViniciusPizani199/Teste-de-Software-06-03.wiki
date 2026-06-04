@@ -13,3 +13,15 @@ Login e acesso ao sistema | Redirecionamento incorreto após seleção do perfil
 </div></div><!--EndFragment-->
 </body>
 </html>
+<html><body>
+<!--StartFragment--><h3 data-section-id="s45a0c" data-start="909" data-end="929">Escala utilizada</h3>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Valor | Severidade
+-- | --
+1-3 | Baixa
+4-6 | Média
+7-10 | Alta
+
+</div></div><!--EndFragment-->
+</body>
+</html>
