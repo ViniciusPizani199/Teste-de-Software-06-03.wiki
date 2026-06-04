@@ -1,6 +1,5 @@
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -12,16 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/vipiz/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/vipiz/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
@@ -760,12 +750,6 @@ correspondente ao perfil do usuário.<o:p></o:p></p>
 <p class=MsoNormal>O sistema possui três perfis (Aluno, Professor e
 Coordenação). Caso o redirecionamento esteja incorreto, o usuário pode acessar
 uma página errada ou receber erro de navegação.<o:p></o:p></p>
-
-<div class=MsoNormal align=center style='text-align:center'>
-
-<hr size=2 width="100%" align=center>
-
-</div>
 
 <p class=MsoNormal>Tabela FMEA<o:p></o:p></p>
 
