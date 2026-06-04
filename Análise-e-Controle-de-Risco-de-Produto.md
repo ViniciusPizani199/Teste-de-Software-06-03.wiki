@@ -654,13 +654,6 @@ href="file:///C:/Users/vipiz/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -722,90 +715,6 @@ href="file:///C:/Users/vipiz/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:888805993;
-	mso-list-template-ids:-1319483098;}
-@list l1
-	{mso-list-id:1946763934;
-	mso-list-template-ids:-228678316;}
-@list l1:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:36.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Symbol;}
-@list l1:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:72.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:"Courier New";
-	mso-bidi-font-family:"Times New Roman";}
-@list l1:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:108.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:144.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:180.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:216.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:252.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:288.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-@list l1:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:324.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:Wingdings;}
-ol
-	{margin-bottom:0cm;}
-ul
-	{margin-bottom:0cm;}
 -->
 </style>
 <!--[if gte mso 10]>
@@ -866,25 +775,6 @@ Função | Modo de Falha | Efeito da Falha | Causa Potencial | Severidade (S) | 
 Login e acesso ao sistema | Redirecionamento incorreto após seleção do perfil | Usuário acessa área errada ou recebe erro 404 | Link incorreto no HTML ou erro na navegação | 8 | 4 | 3 | 96 | Realizar testes de navegação para todos os perfis e   validar os links das páginas
 
 
-
-<p class=MsoNormal>Prioridade dos riscos<o:p></o:p></p>
-
-<ol style='margin-top:0cm' start=1 type=1>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-04
-     – Layout quebrado em dispositivos móveis (RPN 105) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-01
-     – Redirecionamento incorreto após login (RPN 96) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-05
-     – Botão sem ação definida (RPN 72) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-06
-     – Conteúdo incorreto exibido no perfil (RPN 60) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-07
-     – Página em branco ao acessar funcionalidade (RPN 48) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-02
-     – Link quebrado nas páginas públicas (RPN 40) <o:p></o:p></li>
- <li class=MsoNormal style='mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'>MF-03
-     – Menu lateral não exibido (RPN 36)<o:p></o:p></li>
-</ol>
 
 <!--EndFragment-->
 </body>
