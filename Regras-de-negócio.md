@@ -12,7 +12,6 @@
 
 1. O acesso ao sistema será permitida apenas mediante login com email e senha. 
 2. Todo compromisso deverá conter obrigatoriamente título, data e horário. 
-3. Não será permitido cadastrar 2 compromissos para o mesmo usuário. 
-4. O usuário poderá visualizar e modificar  apenas compromissos criados por ele. 
-5. O sistema deverá enviarc notifucações antes do horário de compromissos.
-6. O título do compromisso deverá conter no mínimo 3 caracters.  
+3. O usuário poderá visualizar e modificar  apenas compromissos criados por ele. 
+4. O sistema deverá enviarc notifucações antes do horário de compromissos.
+5. O título do compromisso deverá conter no mínimo 3 caracters.  
