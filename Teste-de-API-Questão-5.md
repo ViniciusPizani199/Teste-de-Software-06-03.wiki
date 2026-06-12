@@ -47,6 +47,4 @@ CT02 – Limite mínimo
 
 }
 
-Resultado esperado:
-
-Compromisso criado
+Resultado esperado: Compromisso criado
