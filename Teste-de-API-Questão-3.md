@@ -54,6 +54,5 @@ pm.test("Email institucional obrigatório", function () {
 
     var json = pm.response.json();
 
-    pm.expect(json.mensagem).to.eql("Email institucional obrigatório");
-
-});
+    pm.expect(json.mensagem).to.eql("Email institucional obrigatório"); 
+}); 
