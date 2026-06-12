@@ -31,9 +31,7 @@ CT01 – Abaixo do mínimo
 
 }
 
-Resultado esperado:
-
-Título inválido
+Resultado esperado: Título inválido
 
 CT02 – Limite mínimo
 
