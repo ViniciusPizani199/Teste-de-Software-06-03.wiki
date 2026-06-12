@@ -6,7 +6,6 @@ POST /compromissos
 
 Descrição
 
-
 Cadastra um compromisso no calendário do usuário.
 
 Body
