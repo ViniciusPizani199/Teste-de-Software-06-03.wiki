@@ -1,4 +1,4 @@
-8. Relatório de Teste
+8. Relatório de Teste.
 
 CT01 – Cadastro válido de compromisso
 
