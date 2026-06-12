@@ -4,7 +4,7 @@ Tela: Cadastro de Compromisso
 
 Técnica: Análise de Valor de Borda
 
-Regra
+Regras
 
 O título do compromisso deve possuir:
 
