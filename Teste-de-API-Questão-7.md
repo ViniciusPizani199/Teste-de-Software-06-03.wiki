@@ -1,4 +1,4 @@
-7. Implementação do Teste no Postman
+7. Implementação do Teste no Postman.
 
 URL
 
